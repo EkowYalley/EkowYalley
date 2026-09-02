@@ -1,8 +1,45 @@
-## Hello
-My name is Ekow Yalley. I am an Econmetrics graduate from the University of Michigan, class of 2021. This GitHub displays some of my work as well as my professional portfolio, which has 3 projects I wanted to show off that represent some of the work I've been doing. The first is a project that I believe displays my Python skills outside of data science, and is a game I made in Turtle called Me vs. You. The second is some of my SQL work, where I explore different questions that show off my skills in SQL. lastly is an AWS project where I answered a stakeholder question with S3, Athena, SageMaker, and my prior machine learning knowledge. 
+# Ekow Yalley
 
-Portfolio:
-https://github.com/EkowYalley/professional_portfolio_Ekow.git
-Website:
-https://ekowyalley.github.io/professional_portfolio_Ekow/
+Data analyst focused on turning operational data into reliable reporting, practical forecasts, and clearer decisions.
 
+I earned a Bachelor of Science from the University of Michigan, completing a double major in Econometrics (Data Science) and Biology. I currently work as an Operations Data Analyst at Eco-Rubber Limited, where my work centers on improving how agricultural, factory, inventory, and logistics data are collected and used.
+
+I am based in **Bellbrook, Ohio** and interested in entry-level and junior opportunities in data analysis, business intelligence, reporting, data quality, and operations analytics.
+
+## What I work with
+
+- **Analysis:** Python, pandas, NumPy, SQL, Excel
+- **Modeling:** scikit-learn, classification, validation, exploratory analysis
+- **Data systems:** ETL concepts, relational data modeling, AWS S3 and Athena
+- **Delivery:** Jupyter, Git, Docker, dashboards, technical documentation
+
+## Selected projects
+
+### [AWS NYC 311 Service Resolution Modeling](https://github.com/EkowYalley/aws-nyc311-yalleyek)
+
+Built a leakage-safe logistic-regression baseline using 49,999 validated public NYC 311 records. The corrected model achieved 78.7% accuracy, 73.7% recall, and 88.3% ROC AUC against a 59.5% majority-class accuracy benchmark. Six automated checks verify the timestamp-based target, feature separation, split integrity, and prediction bounds.
+
+### [Rental Revenue Analysis in SQL](https://github.com/EkowYalley/cmse492-hw02-yalleyek)
+
+Analyzed $67,406.56 of linked rental revenue across 200 actors using joins, common table expressions, grouped aggregation, and window functions. Five automated checks pass, including source-revenue reconciliation and category-share validation. The repository clearly distinguishes associated film revenue from causal actor impact.
+
+### [Regional Sales Reporting Pipeline](https://github.com/EkowYalley/cmse492-hw01-yalleyek)
+
+Built a reproducible Python pipeline that validates sales and customer files, joins them, creates regional/category reporting, and reconciles $7,816.00 from source to output. Eight production checks and four unit tests pass; the 48-row supplied sample is explicitly described as a workflow demonstration rather than production scale.
+
+## Current professional focus
+
+At Eco-Rubber Limited, I am developing data workflows intended to support:
+
+- Weather- and tree-informed tapping decisions.
+- Earlier detection of abnormal factory-equipment conditions.
+- A centralized source of truth across purchasing, inventory, production, and shipping data.
+
+These systems are still being implemented, so I do not claim measured operational results that have not yet been validated.
+
+## Links
+
+- [Portfolio](https://ekowyalley.github.io/professional_portfolio_Ekow/)
+- [Website](https://ekowyalley.com/)
+- [LinkedIn](https://www.linkedin.com/in/ekow-yalley-29869a260/)
+- [Email](mailto:ekowny@gmail.com)
