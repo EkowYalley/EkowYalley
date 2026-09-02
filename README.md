@@ -15,15 +15,15 @@ I am based in **Bellbrook, Ohio** and interested in entry-level and junior oppor
 
 ## Selected projects
 
-### [AWS NYC 311 Service Resolution Modeling](https://github.com/EkowYalley/aws-nyc311-yalleyek)
+### [AWS NYC 311 Service Resolution Modeling](https://github.com/EkowYalley/AWS-NYC311-Resolution-Modeling)
 
 Built a leakage-safe logistic-regression baseline using 49,999 validated public NYC 311 records. The corrected model achieved 78.7% accuracy, 73.7% recall, and 88.3% ROC AUC against a 59.5% majority-class accuracy benchmark. Six automated checks verify the timestamp-based target, feature separation, split integrity, and prediction bounds.
 
-### [Rental Revenue Analysis in SQL](https://github.com/EkowYalley/cmse492-hw02-yalleyek)
+### [Rental Revenue Analysis in SQL](https://github.com/EkowYalley/SQL-Rental-Revenue-Analysis)
 
 Analyzed $67,406.56 of linked rental revenue across 200 actors using joins, common table expressions, grouped aggregation, and window functions. Five automated checks pass, including source-revenue reconciliation and category-share validation. The repository clearly distinguishes associated film revenue from causal actor impact.
 
-### [Regional Sales Reporting Pipeline](https://github.com/EkowYalley/cmse492-hw01-yalleyek)
+### [Regional Sales Reporting Pipeline](https://github.com/EkowYalley/Regional-Sales-Reporting-Pipeline)
 
 Built a reproducible Python pipeline that validates sales and customer files, joins them, creates regional/category reporting, and reconciles $7,816.00 from source to output. Eight production checks and four unit tests pass; the 48-row supplied sample is explicitly described as a workflow demonstration rather than production scale.
 
@@ -39,7 +39,7 @@ These systems are still being implemented, so I do not claim measured operationa
 
 ## Links
 
-- [Portfolio](https://ekowyalley.github.io/professional_portfolio_Ekow/)
+- [Portfolio](https://ekowyalley.github.io/Professional-Portfolio/)
 - [Website](https://ekowyalley.com/)
 - [LinkedIn](https://www.linkedin.com/in/ekow-yalley-29869a260/)
 - [Email](mailto:ekowny@gmail.com)
