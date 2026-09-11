@@ -2,7 +2,7 @@
 
 Data analyst focused on turning operational data into reliable reporting, practical forecasts, and clearer decisions.
 
-I earned a Bachelor of Science from the University of Michigan, completing a double major in Econometrics/Data Science and Biology. I currently work as an Operations Data Analyst at Eco-Rubber Limited, where I build data workflows spanning agricultural planning, factory monitoring, inventory, purchasing, and logistics.
+I earned a Bachelor of Science from the University of Michigan, completing a double major in Data Science (Econometrics) and Biology. I currently work as an Operations Data Analyst at Eco-Rubber Limited, where I build data workflows spanning agricultural planning, factory monitoring, inventory, purchasing, and logistics.
 
 I am based in **Columbus, Ohio** and exploring entry-level and junior opportunities in data analysis, business intelligence, reporting, data quality, operations analytics, and data science.
 
